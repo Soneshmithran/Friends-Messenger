@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <linearGradient id="ringGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#C46243" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Claude-style rounded squircle background -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)" stroke="#E3DED2" stroke-width="6"/>
+  <circle cx="256" cy="256" r="154" fill="url(#ringGlow)"/>
+
+  <!-- 4 Hands joining one over another in a circle -->
+  <g transform="translate(256, 256)">
+    <!-- Subtle inner connecting circle -->
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#D97757" stroke-width="10" stroke-opacity="0.22"/>
+
+    <!-- Hand 1 (Top -> Right, overlapping next) -->
+    <g transform="rotate(0)">
+      <path d="M -28 -142 C -12 -156, 18 -154, 34 -136 L 86 -78 C 98 -64, 96 -42, 82 -30 C 68 -18, 46 -20, 34 -34 L -12 -86 C -18 -92, -26 -86, -22 -78 L 12 -32 C 20 -20, 14 -6, 0 -4 C -12 -2, -24 -10, -32 -22 L -66 -74 C -82 -98, -72 -130, -28 -142 Z"
+            fill="#D97757" stroke="#FAF9F5" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Cuff / sleeve -->
+      <rect x="-46" y="-168" width="52" height="28" rx="12" transform="rotate(-14)" fill="#2F2D2A" stroke="#FAF9F5" stroke-width="5"/>
+    </g>
+
+    <!-- Hand 2 (Right -> Bottom) -->
+    <g transform="rotate(90)">
+      <path d="M -28 -142 C -12 -156, 18 -154, 34 -136 L 86 -78 C 98 -64, 96 -42, 82 -30 C 68 -18, 46 -20, 34 -34 L -12 -86 C -18 -92, -26 -86, -22 -78 L 12 -32 C 20 -20, 14 -6, 0 -4 C -12 -2, -24 -10, -32 -22 L -66 -74 C -82 -98, -72 -130, -28 -142 Z"
+            fill="#E38E70" stroke="#FAF9F5" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="-46" y="-168" width="52" height="28" rx="12" transform="rotate(-14)" fill="#5E5A54" stroke="#FAF9F5" stroke-width="5"/>
+    </g>
+
+    <!-- Hand 3 (Bottom -> Left) -->
+    <g transform="rotate(180)">
+      <path d="M -28 -142 C -12 -156, 18 -154, 34 -136 L 86 -78 C 98 -64, 96 -42, 82 -30 C 68 -18, 46 -20, 34 -34 L -12 -86 C -18 -92, -26 -86, -22 -78 L 12 -32 C 20 -20, 14 -6, 0 -4 C -12 -2, -24 -10, -32 -22 L -66 -74 C -82 -98, -72 -130, -28 -142 Z"
+            fill="#C76342" stroke="#FAF9F5" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="-46" y="-168" width="52" height="28" rx="12" transform="rotate(-14)" fill="#2F2D2A" stroke="#FAF9F5" stroke-width="5"/>
+    </g>
+
+    <!-- Hand 4 (Left -> Top, tucking over Hand 1's wrist) -->
+    <g transform="rotate(270)">
+      <path d="M -28 -142 C -12 -156, 18 -154, 34 -136 L 86 -78 C 98 -64, 96 -42, 82 -30 C 68 -18, 46 -20, 34 -34 L -12 -86 C -18 -92, -26 -86, -22 -78 L 12 -32 C 20 -20, 14 -6, 0 -4 C -12 -2, -24 -10, -32 -22 L -66 -74 C -82 -98, -72 -130, -28 -142 Z"
+            fill="#EAA48B" stroke="#FAF9F5" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="-46" y="-168" width="52" height="28" rx="12" transform="rotate(-14)" fill="#5E5A54" stroke="#FAF9F5" stroke-width="5"/>
+    </g>
+
+    <!-- Center unity circle -->
+    <circle cx="0" cy="0" r="22" fill="#FAF9F5" stroke="#D97757" stroke-width="6"/>
+  </g>
+</svg>

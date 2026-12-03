@@ -1,0 +1,12 @@
+{
+  "appId": "com.friends.messenger",
+  "appName": "Friends",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#FAF9F5"
+  },
+  "ios": {
+    "backgroundColor": "#FAF9F5"
+  }
+}
